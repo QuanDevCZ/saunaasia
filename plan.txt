@@ -1,0 +1,125 @@
+RESTAURACE SAUNA ASIA - website rebuild
+Started 2026-10-11
+
+GOAL
+Replace https://saunaasia.framer.website/ (basic, static; fonts, colours and images
+disliked) with a new site that keeps the same four pages, restyled after two references,
+with the Digital menu project built into the Menu page.
+
+PAGES (same structure as the old site, Czech copy)
+  index.html   Home: hero -> offers (Asian food, pub, sauna) -> about us -> contacts -> CTA -> footer
+  sauna.html   Sauna: hero, availability (winter season only, men/women schedule), pricing, photo gallery
+  menu.html    Menu: the digital menu, rendered from menu/menu.json (copied from Desktop/Digital menu)
+  kontakt.html Contact: basic contact info (hours, phone, address) + map
+
+REAL CONTENT (taken from the old site / menu.json)
+  Hours: Po-So 10:00-22:00, Ne zavreno. Phone +420 608 099 881. Tyrsova 287, Bela pod Bezdezem.
+  Sauna (winter only): St muzi 17-20, Ct zeny 17-20, Pa muzi 17-20, So zeny 16-18 / muzi 18-20.
+  Sauna PRICES DO NOT EXIST on the old site -> placeholder prices, marked "TODO" in sauna.html.
+
+REFERENCES AND WHAT IS TAKEN FROM EACH
+  A) https://social-emails-915865.framer.app/ ("Cavello")
+     - Navbar: floating pill bar, ~1200px wide, centred, top 16px, cream bg, radius ~14px,
+       logo left, links centre (16px), filled CTA button right (radius 8px). Sticky.
+     - Hero: full-bleed photo under the nav, dark wash, centred white headline
+       (Inter Display 72px/400), 20px subline, one button. Content fades/slides in on load.
+     - About section (-> becomes the OFFER section, x3): light grey bg (#F5F6F4); left = image
+       slider (472x554 cards, radius 14px, previous card peeking at the left edge), right =
+       eyebrow "ABOUT US" + hairline rule, 56px heading, 20px grey text, button.
+       Repeated three times (food / pub / sauna), alternating image side.
+     - Connect With Us: centred 56px heading + subline, then 4 equal light-grey cards
+       (radius 12px): title + icon + lines (phone, email, location, hours).
+     - Motion: Framer reveal on scroll (fade + ~40px rise), staggered, eased.
+  B) https://ristorante.framer.website/ ("Ristorante")
+     - Fonts: Jost everywhere. Headings uppercase 500 (h1 80px/1.1, h2 48px), eyebrow 18px 500
+       letter-spacing 0.3em uppercase, body 18-22px 400 grey #454545. Caveat for handwritten
+       accents. Ink #141313 on white.
+     - Minimal, clean, lots of white; menu rows = photo thumb + UPPERCASE name + dotted leader
+       + price + grey description; category headings centred with small ornament lines.
+     - About: full-bleed photo banner, white card overlapping its bottom edge, centred
+       "ABOUT US" eyebrow, big uppercase heading, centred paragraph, then a 3-column strip
+       of icon + short line separated by hairlines.
+
+DESIGN SYSTEM (new - not the old site's)
+  Fonts: Jost (300/400/500/600) + Caveat (accents). Google Fonts, free.
+  Colours (:root tokens): paper #FAF8F4, paper-2 #F2EEE7, ink #161412, ink-2 #4A4541,
+    muted #8A837C, line #E6E0D7, accent lacquer red #A8322A (ties to the menu's red/gold),
+    accent-2 warm gold #B8893B (icons), dark #141210 (footer, hero wash).
+  Radius 14px cards, 999px chips. Max width 1240px.
+  Motion: GSAP 3.12.5 + ScrollTrigger (cdnjs), Lenis 1.3.23 (jsdelivr). Reveal-on-scroll,
+    hero intro stagger, slow hero parallax, auto image sliders in the offer rows.
+    prefers-reduced-motion: no Lenis, no tweens, everything visible.
+  Images: free Unsplash photos (no premium/plus), saved locally in assets/img, credits in
+    assets/credits.json. Real dish photos from the Digital menu reused on the Menu page and
+    in the food slider.
+
+MENU PAGE
+  Old Digital menu live URL (webjohn7.github.io/Menu-saunaasia) returned 404 on 2026-10-11,
+  so the data is copied: menu/menu.json + menu/img/*.webp. menu.js renders it in the website
+  style: sticky category chips, one section per category, rows = photo, number + name,
+  allergens, badges, description, flat price or variant list. Allergen legend at the end.
+  Digital-menu rules kept: never renumber, data drives everything, prices "xx kc".
+  NOTE: two copies of menu.json now exist - Desktop/Digital menu/data/menu.json is the
+  source of truth; re-copy after editing it.
+
+BUILD
+  Zero-build static: index.html, sauna.html, menu.html, kontakt.html, assets/css/styles.css,
+  assets/js/main.js, assets/js/menu.js. Local only, not deployed.
+
+STEPS
+  [x] Analyse old site + both references in Chrome
+  [x] Pick + download Unsplash photos, credits.json; copy menu data + dish photos
+  [x] Build shared CSS/JS, then the four pages
+  [x] Serve locally (npx serve -l 4610 .), sanity probe: GSAP, ScrollTrigger, Lenis loaded;
+      Jost 400/500/600 + Caveat loaded; 0 broken images; no horizontal overflow on all 4 pages
+  [x] Screenshot review 2026-10-11, desktop 1536px - home: hero, stats, 3 offer rows, about,
+      strip, contacts, CTA, footer; sauna: hero, intro, schedule, pricing, gallery;
+      menu: head, chips, a category; contact: cards, map.
+      Fixes made: heading orphans (text-wrap: balance), hero scroll cue hidden on short
+      screens, pricing badge overlapped its title (moved onto the card edge), mobile menu
+      chip bar sat under the navbar.
+  [x] Mobile check (390px iframe): home hero, offer slider, burger menu, menu page - no overflow
+  [x] Report
+  [x] Real sauna prices supplied by the user 2026-10-12 (see revisions below)
+  [ ] Decide hosting / domain (site is local only, not deployed)
+
+KNOWN DIFFERENCES / LIMITS
+  - Fonts: Jost + Caveat, the same free Google fonts Ristorante uses. Cavello's Inter Display
+    was not used, because the user preferred the Ristorante type.
+  - All reference photos replaced (Unsplash + the restaurant's own dish photos).
+  - Cavello's testimonials, FAQ and take-away banner were not carried over (not requested).
+  - menu/menu.json is a copy; re-copy from Desktop/Digital menu/data/menu.json after menu edits.
+  - Sauna page CTA shows the phone number only (no booking system exists).
+
+REVISIONS 2026-10-12 (user feedback round 1)
+  - Navbar: red CTA button is now "Menu" (-> menu.html); "Zavolat" button and the
+    mobile "Zavolat" dropdown item removed; Menu removed from the plain links.
+  - Home: stats section under the hero (32 / 6 / 4) deleted, with its CSS and count-up JS.
+  - Mobile navbar (<=900px): height 88px -> 54px, content vertically centred (the
+    collapsed links row was adding a 24px row-gap); red Menu button stays visible
+    next to the hamburger. Desktop navbar unchanged.
+
+REVISIONS 2026-10-12 (round 2 - sauna prices)
+  - sauna.html pricing now uses the real price list from the user:
+      Single entry  1 h / 1,5 h / 2 h:  adults 140 / 170 / 210 Kc, children 6-15 110 / 140 / 170 Kc
+      Season pass (adults): 6 entries 1 200 Kc, 12 entries 2 400 Kc
+      Towel hire: 20 Kc
+  - The user's list gave the three child prices without durations; they are mapped to
+    1 h / 1,5 h / 2 h (same steps as adults). CONFIRM with the user.
+  - Pass badge changed from "Nejvyhodnejsi" to "Pro stale hosty": 200 Kc per entry is not
+    cheaper than a 1 h or 1,5 h single entry, so "best value" would be untrue.
+  - Placeholder claims removed (pass valid all season, sheet hire) - not in the real list.
+
+REVISIONS 2026-10-12 (round 3 - copywriting, home page)
+  Facts from the user: family business since 2018, the family cooks (keep it neutral, no
+  "tata"), spring rolls wrapped by hand, NOT everything homemade, on tap Kozel, Gambrinus,
+  Klaster; non-alcoholic beer only in bottle/can. Long-time local place people come to sit
+  with friends.
+  - Hero h1: "Asijska kuchyne, ceska hospoda"; subline: family business since 2018, cuisines,
+    the three beers, sauna in winter.
+  - Food: heading "Rodinna kuchyne z Asie"; removed the unverified "broth simmers for hours"
+    and "traditional recipes" claims; mentions hand-wrapped rolls, veg options, smazeny syr.
+  - Pub: heading "Hospoda, kam se chodi leta"; beers named; nealko in bottle and can;
+    removed "na zapas" (no TV confirmed).
+  - CSS: hero h1 scales with width on phones (2 lines down to 320px); below 360px the navbar
+    logo shows the icon only so Menu + toggle stay on one row.

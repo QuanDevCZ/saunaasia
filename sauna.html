@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sauna — Restaurace Sauna Asia</title>
+<meta name="description" content="Sauna v Bělé pod Bezdězem během zimní sezóny. Rozpis pro muže a ženy, ceník a fotografie.">
+<meta name="theme-color" content="#FAF8F4">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Jost:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+
+<header class="nav" aria-label="Hlavní navigace">
+  <a class="logo" href="index.html" aria-label="Sauna Asia — domů">
+    <svg viewBox="0 2.5 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 17h24a12 12 0 0 1-24 0Z" fill="currentColor" stroke="none"/><path d="M11 13c-1.5-1.6 1.5-3.2 0-5M16 13c-1.5-1.6 1.5-3.2 0-5M21 13c-1.5-1.6 1.5-3.2 0-5"/></svg>
+    <span>Sauna Asia</span>
+  </a>
+  <nav class="nav__links" id="nav-links">
+    <a href="index.html">Domů</a>
+    <a href="sauna.html" aria-current="page">Sauna</a>
+    <a href="kontakt.html">Kontakt</a>
+  </nav>
+  <a class="btn btn--primary nav__cta" href="menu.html">Menu</a>
+  <button class="nav__toggle" type="button" aria-label="Otevřít menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+</header>
+
+<main id="obsah">
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="phero">
+    <div class="phero__media" data-parallax>
+      <img src="assets/img/sauna-room.jpg" alt="Dřevěná sauna s lavicemi a kamny uprostřed" width="2400" height="1600" fetchpriority="high">
+    </div>
+    <div class="wrap phero__inner">
+      <span class="eyebrow">Zimní sezóna</span>
+      <h1 class="display">Sauna</h1>
+      <p class="lead">Hřejivý zážitek v chladných měsících.</p>
+    </div>
+  </section>
+
+  <!-- ========== INTRO ========== -->
+  <section class="intro">
+    <div class="wrap intro__grid">
+      <div data-reveal>
+        <span class="eyebrow eyebrow--rule"><span>O sauně</span></span>
+        <h2 class="h2">Teplo, pára a&nbsp;klid</h2>
+      </div>
+      <div data-reveal>
+        <p class="lead">Naše sauna je součástí podniku a topíme v ní během zimy, kdy je o teplo největší zájem. Termíny jsou rozdělené zvlášť pro muže a zvlášť pro ženy, abyste si saunování užili v klidu.</p>
+        <p class="lead">Po saunování si můžete sednout v hospodě nebo si dát něco teplého z naší kuchyně.</p>
+        <span class="season">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11M9 3.5l3 2 3-2M9 20.5l3-2 3 2"/></svg>
+          Provoz pouze v zimním období
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SCHEDULE ========== -->
+  <section class="schedule" id="rozpis">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Kdy je sauna dostupná</span>
+        <h2 class="h2">Rozpis týdne</h2>
+      </div>
+      <div class="days" data-stagger>
+        <div class="day" data-reveal>
+          <div class="day__name">Středa</div>
+          <div class="day__slots">
+            <div class="slot"><span class="slot__time">17:00–20:00</span><span class="tag tag--men">Muži</span></div>
+          </div>
+        </div>
+        <div class="day" data-reveal>
+          <div class="day__name">Čtvrtek</div>
+          <div class="day__slots">
+            <div class="slot"><span class="slot__time">17:00–20:00</span><span class="tag tag--women">Ženy</span></div>
+          </div>
+        </div>
+        <div class="day" data-reveal>
+          <div class="day__name">Pátek</div>
+          <div class="day__slots">
+            <div class="slot"><span class="slot__time">17:00–20:00</span><span class="tag tag--men">Muži</span></div>
+          </div>
+        </div>
+        <div class="day" data-reveal>
+          <div class="day__name">Sobota</div>
+          <div class="day__slots">
+            <div class="slot"><span class="slot__time">16:00–18:00</span><span class="tag tag--women">Ženy</span></div>
+            <div class="slot"><span class="slot__time">18:00–20:00</span><span class="tag tag--men">Muži</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="note" data-reveal>Pondělí, úterý a neděle je sauna zavřená. Mimo zimní sezónu nefunguje.</p>
+    </div>
+  </section>
+
+  <!-- ========== PRICING ========== -->
+  <section class="pricing" id="cenik">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Ceník</span>
+        <h2 class="h2">Kolik to stojí</h2>
+        <p class="lead">Platí se na místě v restauraci.</p>
+      </div>
+      <div class="prices" data-stagger>
+        <div class="price" data-reveal>
+          <div class="price__name">Jednorázový vstup</div>
+          <div class="price__value"><small class="price__from">od</small>130<small>Kč</small></div>
+          <p class="price__desc">Cena podle délky pobytu.</p>
+          <table class="price__table">
+            <thead><tr><th scope="col">Délka</th><th scope="col">Dospělí</th><th scope="col">Děti 6–15&nbsp;let</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1 h</th><td>140 Kč</td><td>110 Kč</td></tr>
+              <tr><th scope="row">1,5 h</th><td>170 Kč</td><td>140 Kč</td></tr>
+              <tr><th scope="row">2 h</th><td>210 Kč</td><td>170 Kč</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="price price--feature" data-reveal>
+          <span class="tag price__badge">Pro stálé hosty</span>
+          <div class="price__name">Permanentka</div>
+          <div class="price__value"><small class="price__from">od</small>1 200<small>Kč</small></div>
+          <p class="price__desc">Pro pravidelné saunaře, dospělí.</p>
+          <ul class="price__rows">
+            <li><span>6 vstupů</span><b>1 200 Kč</b></li>
+            <li><span>12 vstupů</span><b>2 400 Kč</b></li>
+          </ul>
+        </div>
+        <div class="price" data-reveal>
+          <div class="price__name">Půjčení ručníku</div>
+          <div class="price__value">20<small>Kč</small></div>
+          <p class="price__desc">Když si ručník zapomenete doma.</p>
+          <ul class="price__list">
+            <li>Zeptejte se u baru</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bring" data-reveal>
+        <span>Vezměte si: ručník</span><span>prostěradlo na lavici</span><span>pantofle</span><span>pití</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="gallery" id="galerie">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Galerie</span>
+        <h2 class="h2">Atmosféra sauny</h2>
+      </div>
+      <div class="gallery__grid" data-stagger>
+        <figure class="g1" data-reveal><img src="assets/img/sauna-steam.jpg" alt="Pára nad horkými kameny" loading="lazy"></figure>
+        <figure class="g2" data-reveal><img src="assets/img/sauna-bucket.jpg" alt="Věderko a naběračka v sauně" loading="lazy"></figure>
+        <figure class="g3" data-reveal><img src="assets/img/sauna-stove.jpg" alt="Saunová kamna s kameny" loading="lazy"></figure>
+        <figure class="g4" data-reveal><img src="assets/img/sauna-pour.jpg" alt="Polévání kamenů" loading="lazy"></figure>
+        <figure class="g5" data-reveal><img src="assets/img/sauna-lights.jpg" alt="Lavice sauny v tlumeném světle" loading="lazy"></figure>
+        <figure class="g6" data-reveal><img src="assets/img/sauna-bench.jpg" alt="Světlá dřevěná sauna s lavicí" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <a class="logo" href="index.html">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 17h24a12 12 0 0 1-24 0Z" fill="currentColor" stroke="none"/><path d="M11 13c-1.5-1.6 1.5-3.2 0-5M16 13c-1.5-1.6 1.5-3.2 0-5M21 13c-1.5-1.6 1.5-3.2 0-5"/></svg>
+          <span>Sauna Asia</span>
+        </a>
+        <p class="footer__claim">Asijská kuchyně, hospoda a sauna v Bělé pod Bezdězem.</p>
+      </div>
+      <div>
+        <h4>Stránky</h4>
+        <ul class="footer__list">
+          <li><a href="index.html">Domů</a></li>
+          <li><a href="sauna.html">Sauna</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul class="footer__list">
+          <li><a href="tel:+420608099881">+420 608 099 881</a></li>
+          <li>Tyršova 287</li>
+          <li>Bělá pod Bezdězem</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Otevřeno</h4>
+        <ul class="footer__list">
+          <li>Po–So 10:00–22:00</li>
+          <li>Ne zavřeno</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Restaurace Sauna Asia</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
