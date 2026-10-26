@@ -131,7 +131,7 @@
         {
           "number": "8",
           "name": "Pikantní polévka",
-          "description": "Kuře, cibule, mrkev, houby, bambusové výhonky, vejce, paprika, pepř",
+          "description": "Kuře, cibule, mrkev, houby, vejce, paprika, pepř",
           "image": "spicy-soup",
           "allergens": [],
           "spicy": true,
@@ -358,7 +358,12 @@
           "image": "chicken-lemongrass",
           "allergens": [],
           "spicy": true,
-          "price": 135
+          "variantType": "side",
+          "variants": [
+            { "label": "bez přílohy", "price": 135 },
+            { "label": "s rýží", "price": 160 },
+            { "label": "s hranolky", "price": 160 }
+          ]
         },
         {
           "number": "31",

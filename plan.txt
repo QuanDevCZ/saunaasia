@@ -123,3 +123,66 @@ REVISIONS 2026-10-12 (round 3 - copywriting, home page)
     removed "na zapas" (no TV confirmed).
   - CSS: hero h1 scales with width on phones (2 lines down to 320px); below 360px the navbar
     logo shows the icon only so Menu + toggle stay on one row.
+
+2026-10-17 — Digital menu retired
+  The standalone Digital menu project was retired at the user's request (local folder moved to
+  C:UsersDell_trash-2026-10-17; GitHub repo QuanDevCZ/Menu-saunaasia kept). menu/menu.json
+  in this repo is now the single source of truth for the menu.
+
+2026-10-23 — Gift voucher design (darkovy poukaz)
+  GOAL: a printable gift voucher in the website's design system.
+  FILE: poukaz/index.html (self-contained page, uses ../assets/img + Jost/Caveat). Not linked
+    from the site navigation.
+  FORMAT: DL 210 x 99 mm (standard voucher size, 3 fit on A4), two sides.
+    Front: paper half with horizontal logo, eyebrow "Darkovy poukaz", uppercase heading,
+      Caveat accent, value; photo half (hero-pho.jpg, dark wash) with ticket notches and a
+      dashed perforation line, voucher number.
+    Back: fields Pro / Od / Hodnota / Platnost do / Cislo, stamp + signature box, short terms,
+      address, phone, hours, web.
+  SCREEN: both sides shown, editable (contenteditable) value, recipient, from, validity,
+    number; value chips 300 / 500 / 1 000 Kc; Print button.
+  PRINT: @page A4, front on page 1 and back on page 2, same position, with crop marks, so
+    duplex printing lines up. Print colours forced (print-color-adjust: exact).
+  ASSUMPTIONS to confirm with the user: voucher valid for food, drinks and sauna; not
+    exchangeable for cash; validity 12 months; no change given (proposed default terms).
+  STEPS
+    [x] Build poukaz/index.html
+    [x] Headless Chrome check 2026-10-23: desktop 1000px, 390px iframe, PDF = exactly 2 A4 pages.
+        Fixed: blank 3rd PDF page, gap before "Kc", empty space on the back, seal contrast.
+    [x] Report
+  2026-10-24 — 3-up A4 print sheet (user request)
+    PDF C:/Users/Dell/Downloads/poukaz-sauna-asia-3x-A4.pdf: A4 portrait, page 1 = 3 fronts,
+    page 2 = 3 backs, same positions. Vouchers scaled to 90 % (189 x 89 mm) so they stay inside
+    home-printer margins (210 mm would touch the A4 edge); 6 mm gaps, crop marks in the margins.
+    Built from a scratch copy of poukaz/index.html (print CSS + clone script), project file unchanged.
+    2026-10-24: split on request into two 1-page PDFs in Downloads:
+    poukaz-sauna-asia-3x-A4-predni.pdf (3 fronts) and poukaz-sauna-asia-3x-A4-zadni.pdf (3 backs).
+
+----------------------------------------------------------------------
+PHOTOS (2026-10-24) — improve restaurant + sauna photos
+----------------------------------------------------------------------
+Source: images_restaurant/ (12 iPhone 14 Pro shots; the .DNG files are really JPEGs,
+IMG_0216 (1).DNG is a duplicate). Do NOT put anything on the website yet — user reviews first.
+
+Done:
+- images_restaurant/upravene/*_upraveno.jpg — local, non-AI edit (white balance, exposure,
+  shadow lift on the sauna shots, contrast, sharpening, max 2400 px). Content unchanged.
+
+Blocked:
+- Higgsfield account has 0 credits (free plan, no unlimited gens). One GPT Image 2.5 edit at
+  high/2K = 2.75 credits. Plan once credits exist (~12 edits + ~6 new shots, about 50 credits):
+  1. Reference edits (gpt_image_2_5, original as image_reference, 2K, high): same room and
+     furniture, professional interior photography, warm light, tidy tables, no guests, straight
+     verticals. Sauna: warm amber stove glow, light steam. Plunge pool: clear water, reflections.
+  2. New detail shots derived from the real photos: beer being poured at the taps (IMG_0206),
+     stove with stones + bucket (IMG_0220), towels on the loungers (IMG_0216/0218), a set table
+     in the dining room (IMG_0212). No invented food or rooms the venue doesn't have.
+  3. Output to images_restaurant/higgsfield/ for review, not to the website.
+  2026-10-24 — real photos put on the website (user request; user picked placement):
+    Home pub slider: pub-taps, pub-glasses, pub-dining (0210), pub-dining-2 (0211).
+    Home sauna slider: sauna-cabin, sauna-cabin-2, sauna-pool, sauna-rest.
+    Home About banner: about-dining (0215, user's choice).
+    Sauna page: hero sauna-cabin (0220); gallery reduced from 6 to 4 tiles (g1-g4 fill two rows)
+      with sauna-cabin-2, sauna-rest, sauna-pool, sauna-rest-2; mobile g4 spans 2 cols.
+    Portrait slider crops use per-image object-position. 12 replaced Unsplash files removed
+      (git rm) and their credits.json entries dropped. Not committed.

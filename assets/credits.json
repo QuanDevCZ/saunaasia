@@ -14,13 +14,6 @@
     "license": "Unsplash License"
   },
   {
-    "file": "assets/img/about-counter.jpg",
-    "id": "oIHOjwrXVlI",
-    "author": "Anh Nguyen",
-    "source": "https://unsplash.com/photos/bowls-and-spices-on-top-of-table-oIHOjwrXVlI",
-    "license": "Unsplash License"
-  },
-  {
     "file": "assets/img/food-bowl.jpg",
     "id": "ao-OTz3lMBk",
     "author": "Sergei Mironov",
@@ -32,83 +25,6 @@
     "id": "hepyY3nHyXg",
     "author": "北美餐饮通",
     "source": "https://unsplash.com/photos/empty-restaurant-interior-with-traditional-chinese-decor-hepyY3nHyXg",
-    "license": "Unsplash License"
-  },
-  {
-    "file": "assets/img/pub-pour.jpg",
-    "id": "VJXLzQi5TlE",
-    "author": "Amie Johnson",
-    "source": "https://unsplash.com/photos/person-filling-beer-on-glass-VJXLzQi5TlE",
-    "license": "Unsplash License"
-  },
-  {
-    "file": "assets/img/pub-glasses.jpg",
-    "id": "HWCrIwhAMmA",
-    "author": "Haberdoedas",
-    "source": "https://unsplash.com/photos/beer-taps-and-glasses-on-a-bar-counter-HWCrIwhAMmA",
-    "license": "Unsplash License"
-  },
-  {
-    "file": "assets/img/pub-taps.jpg",
-    "id": "2B9xlx1sWrk",
-    "author": "Adam Wilson",
-    "source": "https://unsplash.com/photos/a-man-is-filling-a-glass-of-beer-2B9xlx1sWrk",
-    "license": "Unsplash License"
-  },
-  {
-    "file": "assets/img/pub-bar.jpg",
-    "id": "jwowyIij6ss",
-    "author": "KC Shum",
-    "source": "https://unsplash.com/photos/a-dimly-lit-bar-with-lots-of-bottles-jwowyIij6ss",
-    "license": "Unsplash License"
-  },
-  {
-    "file": "assets/img/sauna-steam.jpg",
-    "id": "IsDUT74YEp4",
-    "author": "HUUM",
-    "source": "https://unsplash.com/photos/sauna-heater-with-hot-stones-IsDUT74YEp4",
-    "license": "Unsplash License"
-  },
-  {
-    "file": "assets/img/sauna-room.jpg",
-    "id": "Cu0CbpD87-s",
-    "author": "HUUM",
-    "source": "https://unsplash.com/photos/a-wooden-room-with-benches-and-a-round-table-Cu0CbpD87-s",
-    "license": "Unsplash License"
-  },
-  {
-    "file": "assets/img/sauna-bucket.jpg",
-    "id": "oqDNoKPf4YM",
-    "author": "Lukas Kubica",
-    "source": "https://unsplash.com/photos/a-wooden-sauna-with-a-black-bucket-and-two-wooden-spoons-oqDNoKPf4YM",
-    "license": "Unsplash License"
-  },
-  {
-    "file": "assets/img/sauna-pour.jpg",
-    "id": "tYVKTELSptU",
-    "author": "HUUM",
-    "source": "https://unsplash.com/photos/water-is-being-poured-onto-hot-sauna-rocks-tYVKTELSptU",
-    "license": "Unsplash License"
-  },
-  {
-    "file": "assets/img/sauna-bench.jpg",
-    "id": "DeYbNYGucjk",
-    "author": "JosephAli Music",
-    "source": "https://unsplash.com/photos/a-wooden-room-with-a-bench-and-a-light-DeYbNYGucjk",
-    "license": "Unsplash License"
-  },
-  {
-    "file": "assets/img/sauna-lights.jpg",
-    "id": "YbQhnwrAUio",
-    "author": "Mo Khalil",
-    "source": "https://unsplash.com/photos/sauna-benches-YbQhnwrAUio",
-    "license": "Unsplash License"
-  },
-  {
-    "file": "assets/img/sauna-stove.jpg",
-    "id": "DINpA68Jt2U",
-    "author": "HUUM",
-    "source": "https://unsplash.com/photos/a-bucket-of-rocks-sitting-on-top-of-a-wooden-floor-DINpA68Jt2U",
     "license": "Unsplash License"
   }
 ]

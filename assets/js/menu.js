@@ -1,7 +1,6 @@
 /* ============================================================
    Menu page — renders menu/menu.json in the website's style.
-   menu.json is a copy of Desktop/Digital menu/data/menu.json, which
-   stays the single source of truth: dish numbers, prices, allergens
+   menu.json is the single source of truth: dish numbers, prices, allergens
    and categories all come from the data, nothing is hardcoded here.
    DOM is built with createElement/textContent only.
    ============================================================ */

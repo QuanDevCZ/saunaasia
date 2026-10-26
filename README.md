@@ -23,9 +23,9 @@ Then open http://localhost:4610.
 - `assets/css/styles.css` holds the shared styles (Jost + Caveat from Google Fonts)
 - `assets/js/main.js` handles the navbar, scroll reveals and sliders (GSAP + Lenis from CDN)
 - `assets/js/menu.js` renders the menu from `menu/menu.json`
-- `assets/img/` has Unsplash photos, credited in `assets/credits.json`. `menu/img/` has the restaurant's dish photos
+- `assets/img/` has the restaurant's own pub, sauna and dining-room photos (`pub-*`, `sauna-*`, `about-dining.jpg`, edited from `images_restaurant/`) plus a few Unsplash food photos credited in `assets/credits.json`. `menu/img/` has the restaurant's dish photos
 
 ## Editing the menu
 
-`menu/menu.json` is a copy. The source of truth is the Digital menu project
-(`data/menu.json`). Edit it there, copy it here, then commit and push.
+`menu/menu.json` is the source of truth for dishes, prices and allergens. Edit it, then
+commit and push.

@@ -427,8 +427,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .g2 { grid-column: span 4; }
 .g3 { grid-column: span 3; grid-row: span 2; }
 .g4 { grid-column: span 4; }
-.g5 { grid-column: span 7; }
-.g6 { grid-column: span 5; }
 
 /* ---------- contact page ---------- */
 
@@ -540,7 +538,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .gallery__grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; }
   .gallery__grid figure { grid-column: span 1; grid-row: span 1; }
   .gallery__grid .g1 { grid-column: span 2; grid-row: span 2; }
-  .gallery__grid .g5 { grid-column: span 2; }
+  .gallery__grid .g4 { grid-column: span 2; }
 }
 
 @media (max-width: 600px) {
