@@ -81,7 +81,7 @@ STEPS
   [x] Mobile check (390px iframe): home hero, offer slider, burger menu, menu page - no overflow
   [x] Report
   [x] Real sauna prices supplied by the user 2026-10-12 (see revisions below)
-  [ ] Decide hosting / domain (site is local only, not deployed)
+  [x] Hosting: GitHub Pages (quandevcz.github.io/saunaasia). Domain: saunaasia.cz (decided 2026-11-10)
 
 KNOWN DIFFERENCES / LIMITS
   - Fonts: Jost + Caveat, the same free Google fonts Ristorante uses. Cavello's Inter Display
@@ -186,3 +186,29 @@ Blocked:
       with sauna-cabin-2, sauna-rest, sauna-pool, sauna-rest-2; mobile g4 spans 2 cols.
     Portrait slider crops use per-image object-position. 12 replaced Unsplash files removed
       (git rm) and their credits.json entries dropped. Not committed.
+
+----------------------------------------------------------------------
+2026-11-10 — HARDEN, OPTIMISE, OWN DOMAIN (saunaasia.cz)
+----------------------------------------------------------------------
+Decisions (user): domain saunaasia.cz; poukaz/ stays private (gitignored).
+Done:
+  [x] .gitignore: desktop.ini, images_restaurant/ (raw photos ~70 MB), poukaz/
+  [x] Site photos JPG -> WebP q78 (3.7 MB -> ~1.8 MB); heroes resized to 1600 px
+      (hero-pho 636 -> 218 KB, sauna-cabin 425 -> 218 KB). Old JPGs git rm'd, except
+      hero-pho.jpg (used by poukaz). Unused interior-lanterns.jpg removed + its credit.
+  [x] width/height + decoding=async on every <img> (no layout shift)
+  [x] SRI integrity + crossorigin on the 3 CDN scripts (GSAP 3.12.5, ScrollTrigger, Lenis 1.3.23).
+      If a library version changes, the hash must be recomputed.
+  [x] CSP + referrer-policy meta on all pages (GitHub Pages cannot send headers)
+  [x] canonical, Open Graph, Twitter card; og-image.jpg 1200x630; Restaurant JSON-LD on home
+  [x] robots.txt, sitemap.xml, 404.html (root-absolute links -> correct only on the custom domain)
+  [x] Verified locally in Chrome: 4 pages, 0 console/CSP/SRI errors, 0 broken images,
+      menu renders 32 dishes / 7 categories, map iframe loads, 404 page served.
+Next (user):
+  [ ] Buy saunaasia.cz (Czech registrar, check renewal price; no hosting/e-mail add-ons)
+  [ ] DNS: A @ -> 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153;
+      CNAME www -> quandevcz.github.io
+  [ ] Then Claude: add CNAME file, commit + push; GitHub Settings -> Pages: custom domain,
+      Enforce HTTPS; verify domain in GitHub account settings
+  [ ] Google Business Profile -> website = https://saunaasia.cz; retire the Framer site
+  [ ] /ship
