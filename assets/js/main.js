@@ -155,7 +155,6 @@ function wireMotion() {
     var tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
     tl.from('.hero__media img', { scale: 1.12, duration: 2.2, ease: 'power2.out' }, 0)
       .from('.hero__title .line > span', { yPercent: 110, duration: 1.1, stagger: .12 }, .2)
-      .to('.hero [data-hero]', { opacity: 1, duration: .01 }, 0)
       .from('.hero .eyebrow', { y: 20, opacity: 0, duration: .8 }, .1)
       .from('.hero__sub', { y: 24, opacity: 0, duration: .9 }, .65)
       .from('.hero__actions > *', { y: 24, opacity: 0, duration: .8, stagger: .1 }, .8)

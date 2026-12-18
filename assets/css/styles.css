@@ -484,7 +484,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .mcat__blurb { margin-top: 10px; color: var(--muted); font-size: 17px; }
 .mcat__list { margin-top: clamp(24px, 3vw, 36px); }
 
-.dish { display: grid; grid-template-columns: 128px 1fr; gap: 24px; padding: 18px 0; border-top: 1px solid var(--line); }
+.dish { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 24px; padding: 18px 0; border-top: 1px solid var(--line); }
 .dish:first-child { border-top: 0; }
 .dish--nophoto { grid-template-columns: 1fr; }
 .dish__media { width: 128px; height: 108px; border-radius: 8px; overflow: hidden; background: var(--line); }
@@ -548,14 +548,17 @@ ul { margin: 0; padding: 0; list-style: none; }
   .about__card { margin-top: -50px; }
   .hero__actions .btn { width: 100%; }
   .hero__title { font-size: 8.6vw; }
+  /* phone menu rows: smaller photo, and long names wrap instead of pushing the price off-screen */
+  .dish { grid-template-columns: 84px minmax(0, 1fr); gap: 14px; }
+  .dish__media { width: 84px; height: 84px; }
+  .dish__name, .dish__price { font-size: 16px; }
+  .dish__name { overflow-wrap: anywhere; }
+  .leader { min-width: 12px; }
+  .alg-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 359px) {
   /* logo text + Menu + toggle no longer fit on one row: keep only the icon */
   .nav .logo span { display: none; }
-  .dish { grid-template-columns: 84px 1fr; gap: 14px; }
-  .dish__media { width: 84px; height: 84px; }
-  .dish__name, .dish__price { font-size: 16px; }
-  .alg-grid { grid-template-columns: 1fr; }
   .collage { gap: 10px; }
   .collage__col { gap: 10px; }
 }
