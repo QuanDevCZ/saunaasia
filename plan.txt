@@ -212,3 +212,23 @@ Next (user):
       Enforce HTTPS; verify domain in GitHub account settings
   [ ] Google Business Profile -> website = https://saunaasia.cz; retire the Framer site
   [ ] /ship
+
+----------------------------------------------------------------------
+2026-12-18 - OVERNIGHT: FINISH FOR 4/4 (branch night/2026-12-18-finish)
+----------------------------------------------------------------------
+Goal: get the site ready to ship 4/4 without pushing.
+  [x] Menu page overflow on phones fixed: .dish grid uses minmax(0,1fr); the compact phone
+      dish layout (84px photo) now applies at <=600px instead of only <=359px; long names wrap.
+      menu.html at 390px: scrollWidth 390 (was 415).
+  [x] Removed GSAP tween on '.hero [data-hero]' (no such element, console warning on home).
+  [x] Headless Chrome audit, 390 + 1440: index, sauna, menu, kontakt, 404 - no overflow,
+      0 console errors. menu/menu.json unchanged.
+  [x] README tightened (what it is, live URL, run, files, editing the menu).
+  [x] 4/4 gap list in .night/ship-gaps.md (local only).
+Open (user):
+  [ ] Merge night branch, push.
+  [ ] saunaasia.cz is not bought, but canonical/og/sitemap/robots point at it. Buy it or
+      switch those URLs to quandevcz.github.io/saunaasia until then.
+  [ ] 404.html root-absolute links only work on the custom domain.
+  [ ] Home "O nas" banner (about-dining) shows an identifiable guest: ask, crop or blur.
+  [ ] Post, then /ship.
