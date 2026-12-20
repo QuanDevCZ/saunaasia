@@ -193,9 +193,24 @@ function wireMotion() {
   window.addEventListener('load', function () { ST.refresh(); });
 }
 
+/* ---------- map: Google Maps loads only after a click (no Google cookies before consent) ---------- */
+
+function wireMap(box) {
+  var btn = box.querySelector('[data-map-load]');
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = box.getAttribute('data-map-src');
+    f.title = box.getAttribute('data-map-title') || 'Mapa';
+    f.referrerPolicy = 'no-referrer-when-downgrade';
+    box.replaceChildren(f);
+  });
+}
+
 /* ---------- boot ---------- */
 
 wireNav();
+document.querySelectorAll('[data-map-src]').forEach(wireMap);
 document.querySelectorAll('.slider').forEach(wireSlider);
 wireMotion();
 document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });

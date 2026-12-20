@@ -6,7 +6,7 @@
 <title>Kontakt — Restaurace Sauna Asia</title>
 <meta name="description" content="Telefon, adresa a otevírací doba restaurace Sauna Asia, Tyršova 287, Bělá pod Bezdězem.">
 <meta name="theme-color" content="#FAF8F4">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://maps.google.com https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; frame-src https://maps.google.com https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://saunaasia.cz/kontakt.html">
 <meta property="og:type" content="website">
@@ -20,9 +20,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Jost:wght@300;400;500;600&display=swap">
+<link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
@@ -87,8 +85,15 @@
         </div>
       </div>
 
-      <div class="map" data-reveal>
-        <iframe title="Mapa — Tyršova 287, Bělá pod Bezdězem" src="https://maps.google.com/maps?q=Tyr%C5%A1ova%20287%2C%20B%C4%9Bl%C3%A1%20pod%20Bezd%C4%9Bzem&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="map" data-reveal data-map-src="https://maps.google.com/maps?q=Tyr%C5%A1ova%20287%2C%20B%C4%9Bl%C3%A1%20pod%20Bezd%C4%9Bzem&amp;z=16&amp;output=embed" data-map-title="Mapa — Tyršova 287, Bělá pod Bezdězem">
+        <div class="map__gate">
+          <p class="map__title">Tyršova 287, Bělá pod Bezdězem</p>
+          <p class="map__note">Mapa se načte z Google Maps až po kliknutí. Google přitom může ukládat cookies.</p>
+          <div class="map__actions">
+            <button type="button" class="btn btn--dark" data-map-load>Zobrazit mapu</button>
+            <a class="btn btn--line" href="https://maps.google.com/?q=Tyršova+287,+Bělá+pod+Bezdězem" target="_blank" rel="noopener">Otevřít v Google Maps</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>

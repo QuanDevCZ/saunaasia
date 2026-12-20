@@ -232,3 +232,24 @@ Open (user):
   [ ] 404.html root-absolute links only work on the custom domain.
   [ ] Home "O nas" banner (about-dining) shows an identifiable guest: ask, crop or blur.
   [ ] Post, then /ship.
+
+----------------------------------------------------------------------
+2026-12-20 - COOKIES / GDPR: NO GOOGLE BEFORE CONSENT
+----------------------------------------------------------------------
+Goal (user): no cookie banner needed. The site sets no cookies itself; the only third parties
+that could were Google Fonts (visitor IP to Google) and the Google Maps embed (cookies).
+Done:
+  [x] Fonts self-hosted: assets/fonts/ (Jost variable 300-600 + Caveat 500, latin + latin-ext
+      woff2, OFL licences included). @font-face at the top of styles.css; Google Fonts links
+      removed from all 5 pages; jost-latin preloaded. CSP: font-src 'self', no googleapis.
+  [x] Contact map is click-to-load: .map[data-map-src] shows address + note + "Zobrazit mapu"
+      (wireMap in main.js builds the iframe on click) + "Otevrit v Google Maps" link.
+      frame-src 'none' on every page except kontakt.html.
+  [x] Verified in the browser pane: every page contacts only localhost + cdnjs + jsdelivr
+      (no Google) until the map button is clicked; map loads after click; Jost + Caveat
+      loaded; contact page 375px wide with no overflow; 0 console errors.
+Still open:
+  [ ] Business details (owner name, ICO, registered address) in the footer - § 435 OZ.
+      Waiting for the ICO from the user.
+  [ ] Guest face in the "O nas" banner photo (blur/crop or consent).
+  [ ] Buy saunaasia.cz (Wedos, domain only), then CNAME + DNS + Enforce HTTPS.
