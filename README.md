@@ -3,7 +3,7 @@
 Website for Restaurace Sauna Asia in Bělá pod Bezdězem: Asian kitchen, Czech pub, and a sauna in winter.
 Four pages in Czech: home, sauna (schedule and prices), menu and contact. It replaces the old Framer site.
 
-**Live:** https://quandevcz.github.io/saunaasia/
+**Live:** https://saunaasia.cz
 
 ## What's in it
 

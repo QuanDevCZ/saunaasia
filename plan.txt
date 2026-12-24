@@ -253,3 +253,11 @@ Still open:
       Waiting for the ICO from the user.
   [ ] Guest face in the "O nas" banner photo (blur/crop or consent).
   [ ] Buy saunaasia.cz (Wedos, domain only), then CNAME + DNS + Enforce HTTPS.
+
+2026-12-23 — Google Search Console
+  [x] HTTPS enforced on GitHub Pages (http, www, github.io all 301 -> https://saunaasia.cz)
+  [x] Search Console Domain property saunaasia.cz, verified via TXT record at Wedos
+      (google-site-verification=... — do NOT delete that DNS record, verification depends on it)
+  [x] sitemap.xml submitted; indexing requested for https://saunaasia.cz/
+  [ ] Google Business Profile: website https://saunaasia.cz, menu https://saunaasia.cz/menu.html
+  [ ] /ship
